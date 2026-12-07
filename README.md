@@ -1,10 +1,12 @@
 <div align="center">
 
-![Smart Ration Dispenser Banner](images/smart-ration-dispenser-banner.jpg)
+
 
 # 🌾 Smart Ration Dispenser
 
 ### An RFID-authenticated, load-cell-verified, automated ration distribution system inspired by the Tamil Nadu Public Distribution System (TNPDS)
+
+![Smart Ration Dispenser Banner](images/smart-ration-dispenser-banner.jpg)
 
 ![ESP32](https://img.shields.io/badge/ESP32-Main%20Controller-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-Level%20Monitor-00979D?style=for-the-badge&logo=arduino&logoColor=white)
