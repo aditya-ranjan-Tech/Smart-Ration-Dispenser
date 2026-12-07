@@ -160,36 +160,6 @@ The system is split into two independent units.
 
 ---
 
-## 📐 Circuit Diagrams
-
-| ESP32 Unit | Arduino Level Monitor |
-|---|---|
-| ![ESP32 Circuit](circuit-diagram/esp32-circuit.png) | ![Arduino Circuit](circuit-diagram/arduino-circuit.png) |
-
-> 📌 *Update the image file names to match the files in your `circuit-diagram/` folder.*
-
-### Pin Mapping
-
-> 📌 *Fill in your pin tables below.*
-
-**ESP32**
-
-| Module | Pin(s) |
-|---|---|
-| Servo 1–4 | `GPIO __` |
-| RC522 RFID | `GPIO __` |
-| TFT ILI9341 | `GPIO __` |
-| Keypad | `GPIO __` |
-| HX711 Load Cell | `GPIO __` |
-
-**Arduino**
-
-| Module | Pin(s) |
-|---|---|
-| Ultrasonic 1–4 (TRIG / ECHO) | `D__ / D__` |
-| 16×2 I2C LCD | `SDA / SCL` |
-
----
 
 ## ⚙️ How It Works
 
@@ -206,19 +176,6 @@ The system is split into two independent units.
 
 ---
 
-## 🖼️ Project Images
-
-| Front View | Internal Wiring |
-|---|---|
-| ![Front](images/front-view.jpg) | ![Wiring](images/wiring.jpg) |
-
-| Dispensing in Action | TFT Display |
-|---|---|
-| ![Dispensing](images/dispensing.jpg) | ![TFT](images/tft-display.jpg) |
-
-> 📌 *Update the file names to match the photos in your `images/` folder.*
-
----
 
 ## 🎥 Demo Video
 
